@@ -8,6 +8,11 @@ activity tracking and AI insights, self-hosted and **100% free to run**.
 **🔗 Live demo: [nexus-crm-jer2x.vercel.app](https://nexus-crm-jer2x.vercel.app/)** —
 click **"Try the demo"** on the sign-in page for a one-click seeded workspace.
 
+<p>
+  <img src="docs/screenshots/dashboard.webp" width="49%" alt="Nexus CRM dashboard: open pipeline, weighted forecast, won revenue and win-rate cards above a pipeline-by-stage bar chart and a revenue-won line chart">
+  <img src="docs/screenshots/deals-pipeline.webp" width="49%" alt="Nexus CRM deals board: a drag-and-drop kanban of deals across the Lead, Qualified, Proposal, Negotiation and Won stages">
+</p>
+
 **Demo accounts** (after seeding):
 
 | Role | Email | Password |
